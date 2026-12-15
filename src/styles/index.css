@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   IKAS Integrated Facility Solutions Ltd — Design Tokens
+   Source: Official IKAS PROFILE.pdf (InDesign vector extraction) + Brand Brief
+   ========================================================================== */
+@theme {
+  /* Brand Colours */
+  --color-brand-primary: #EE306F;
+  --color-brand-hover: #D14870;
+  --color-brand-deep: #B81D52;
+  --color-brand-tint: #FEEEF4;
+
+  /* Neutrals & Inks */
+  --color-ink-black: #080808;
+  --color-ink-charcoal: #2B2B2B;
+  --color-ink-muted: #5C5C5C;
+
+  /* Surfaces */
+  --color-surface-white: #FFFFFF;
+  --color-surface-neutral: #F7F5F5;
+
+  /* Borders */
+  --color-border-subtle: #E6E2E2;
+  --color-border-dark: #242424;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Architectural Shadows */
+  --shadow-editorial: 0 12px 32px -16px rgba(8, 8, 8, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-charcoal);
+    background-color: var(--color-surface-white);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    color: var(--color-ink-black);
+    letter-spacing: -0.02em;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial Utility Classes */
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
