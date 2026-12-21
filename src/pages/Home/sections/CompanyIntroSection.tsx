@@ -1,4 +1,5 @@
 import { ArrowRight, Check } from 'lucide-react';
+import hero2Image from '@/assets/images/hero2.JPG';
 import { Button } from '@/components/common/Button';
 import { Container } from '@/components/common/Container';
 import { EditorialImage } from '@/components/common/EditorialImage';
@@ -13,18 +14,20 @@ export function CompanyIntroSection() {
     <section className="border-b border-border-subtle bg-surface-neutral py-14 lg:py-20">
       <Container>
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Asymmetrical Left Editorial Image (5 cols) */}
-          <Reveal variant="curtain" duration={0.7} className="order-2 lg:order-1 lg:col-span-5">
+          {/* Asymmetrical Left Editorial Image (6 cols) */}
+          <Reveal variant="curtain" duration={0.7} className="order-2 lg:order-1 lg:col-span-6">
             <EditorialImage
-              aspect="4/5"
+              src={hero2Image}
+              aspect="3/2"
               placeholderCategory={intro.imageSlot.category}
               placeholderLabel={intro.imageSlot.label}
               alt={intro.imageSlot.alt}
+              className="shadow-[var(--shadow-editorial)]"
             />
           </Reveal>
 
-          {/* Right Editorial Copy (7 cols) */}
-          <Reveal variant="fade-up" delay={0.1} className="order-1 lg:order-2 lg:col-span-7">
+          {/* Right Editorial Copy (6 cols) */}
+          <Reveal variant="fade-up" delay={0.1} className="order-1 lg:order-2 lg:col-span-6">
             <SectionHeading eyebrow={intro.eyebrow} title={intro.heading} />
 
             <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-charcoal sm:text-lg">

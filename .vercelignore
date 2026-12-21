@@ -1,0 +1,6 @@
+# Exclude large reference files and planning docs from Vercel upload bundle
+IKAS PROFILE.pdf
+Master prompt.md
+docs/
+IKAS colored.png
+IKAS white.png

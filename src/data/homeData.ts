@@ -1,3 +1,6 @@
+import ikasCorporateImage from '@/assets/images/ikas-corporate.jpg';
+import ikasHomeImage from '@/assets/images/IKAS HOME.JPG';
+
 export interface HomeServiceItem {
   id: string;
   number: string;
@@ -44,7 +47,7 @@ export const homeData = {
       category: 'Hero Photography · 01',
       label:
         'Uniformed IKAS facility & cleaning professionals delivering service inside a pristine modern commercial or residential environment in Uganda',
-      alt: 'IKAS professional facility solutions team maintaining a clean modern space',
+      alt: 'IKAS Integrated Facility Solutions team in branded black and magenta uniforms preparing cleaning solutions on site',
     },
   },
 
@@ -66,7 +69,7 @@ export const homeData = {
       category: 'Company Introduction · 02',
       label:
         'Editorial architectural view of an immaculate modern office reception or contemporary Kampala residence reflecting IKAS standards',
-      alt: 'Clean, organised modern environment managed by IKAS',
+      alt: 'IKAS team member caring for large glass windows inside a modern residence',
     },
   },
 
@@ -87,7 +90,8 @@ export const homeData = {
         imageSlot: {
           category: 'IKAS Home · 03',
           label: 'Bright, spotless modern living room and kitchen interior in a residential home',
-          alt: 'IKAS Home residential cleaning and housekeeping',
+          alt: 'IKAS Home team member cleaning residential living room upholstery',
+          src: ikasHomeImage,
         },
       },
       {
@@ -101,7 +105,8 @@ export const homeData = {
         imageSlot: {
           category: 'IKAS Corporate · 04',
           label: 'Clean, well-maintained corporate office workspace and boardroom environment',
-          alt: 'IKAS Corporate commercial cleaning and office hygiene',
+          alt: 'IKAS Corporate team member in branded uniform cleaning office lounge furniture',
+          src: ikasCorporateImage,
         },
       },
       {

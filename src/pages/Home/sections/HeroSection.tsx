@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
+import heroImage from '@/assets/images/hero.jpg';
 import { Button } from '@/components/common/Button';
 import { Container } from '@/components/common/Container';
 import { EditorialImage } from '@/components/common/EditorialImage';
@@ -17,14 +18,14 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-7"
+            className="lg:col-span-6"
           >
             <div className="mb-5 inline-flex items-center gap-3">
               <span className="h-px w-8 bg-brand-primary" aria-hidden="true" />
               <span className="eyebrow text-brand-primary">{hero.eyebrow}</span>
             </div>
 
-            <h1 className="font-display text-[2.5rem] font-extrabold leading-[1.04] tracking-[-0.03em] text-ink-black sm:text-5xl lg:text-[4rem] xl:text-[4.35rem]">
+            <h1 className="font-display text-[2.5rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-ink-black sm:text-5xl lg:text-[3.35rem] xl:text-[3.9rem]">
               CLEAN SPACES.
               <br />
               <span className="text-brand-primary">EXCEPTIONAL</span> SERVICE.
@@ -67,7 +68,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className="relative lg:col-span-5"
+            className="relative lg:col-span-6"
           >
             {/* Subtle editorial magenta accent bar */}
             <div
@@ -75,7 +76,8 @@ export function HeroSection() {
               className="absolute -bottom-3 -left-3 hidden h-28 w-28 border-b-2 border-l-2 border-brand-primary sm:block"
             />
             <EditorialImage
-              aspect="4/5"
+              src={heroImage}
+              aspect="3/2"
               priority
               placeholderCategory={hero.imageSlot.category}
               placeholderLabel={hero.imageSlot.label}
