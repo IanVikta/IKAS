@@ -1,3 +1,5 @@
+import eventImage from '@/assets/images/event.jpg';
+import facilityImage from '@/assets/images/facility.jpg';
 import ikasCorporateImage from '@/assets/images/ikas-corporate.jpg';
 import ikasHomeImage from '@/assets/images/IKAS HOME.JPG';
 
@@ -120,7 +122,8 @@ export const homeData = {
         imageSlot: {
           category: 'IKAS Events · 05',
           label: 'Elegantly arranged wedding, kwanjula or corporate conference venue in Uganda',
-          alt: 'IKAS Events planning, coordination and management',
+          alt: 'IKAS Events team in branded uniforms performing post-event outdoor venue clean-up',
+          src: eventImage,
         },
       },
       {
@@ -134,7 +137,8 @@ export const homeData = {
         imageSlot: {
           category: 'IKAS Facility Support · 06',
           label: 'Facility supervisor inspecting commercial building premises and maintenance standards',
-          alt: 'IKAS Facility Support property and janitorial services',
+          alt: 'IKAS Facility Support team in branded uniforms cleaning and sanitising a healthcare facility',
+          src: facilityImage,
         },
       },
     ] satisfies HomeServiceItem[],

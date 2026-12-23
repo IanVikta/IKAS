@@ -1,3 +1,5 @@
+import facultyImage from '@/assets/images/faculty.JPG';
+
 export const servicesData = {
   hero: {
     eyebrow: 'Our Services',
@@ -154,7 +156,8 @@ export const servicesData = {
     imageSlot: {
       category: 'Services · Facility Support · 13',
       label: 'Facility operations supervisor reviewing building hygiene, grounds and inspection checklists',
-      alt: 'IKAS Facility Support integrated property services',
+      alt: 'IKAS Facility Support team member in branded uniform cleaning commercial building glass and entrance',
+      src: facultyImage,
     },
   },
 } as const;

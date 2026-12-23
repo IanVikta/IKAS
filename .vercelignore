@@ -1,6 +1,10 @@
-# Exclude large reference files and planning docs from Vercel upload bundle
-IKAS PROFILE.pdf
-Master prompt.md
-docs/
-IKAS colored.png
-IKAS white.png
+# Exclude large reference files, duplicate root images, and unoptimised source masters
+/IKAS PROFILE.pdf
+/Master prompt.md
+/docs/
+/IKAS colored.png
+/IKAS white.png
+/hero.jpg
+/hero2.JPG
+/fab friday.jpg
+/src/assets/images/corporate.jpg

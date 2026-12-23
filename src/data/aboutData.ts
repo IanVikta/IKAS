@@ -1,3 +1,5 @@
+import briefImage from '@/assets/images/brief.jpg';
+
 export interface CoreValue {
   number: string;
   title: string;
@@ -72,7 +74,8 @@ export const aboutData = {
     imageSlot: {
       category: 'About IKAS · 09',
       label: 'IKAS operations supervisor and uniformed team conducting a pre-service briefing inside a modern Kampala facility',
-      alt: 'IKAS Integrated Facility Solutions team in Uganda',
+      alt: 'IKAS supervisor briefing uniformed facility team members with cleaning supplies on site',
+      src: briefImage,
     },
   },
 

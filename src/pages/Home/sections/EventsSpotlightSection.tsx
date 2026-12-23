@@ -1,4 +1,4 @@
-import { ArrowRight, Sparkles } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/common/Button';
 import { Container } from '@/components/common/Container';
 import { EditorialImage } from '@/components/common/EditorialImage';
@@ -24,7 +24,7 @@ export function EventsSpotlightSection() {
 
             <div className="mt-6 rounded-sm border border-border-dark bg-white/[0.04] p-5">
               <div className="flex items-start gap-3">
-                <Sparkles className="mt-0.5 h-5 w-5 shrink-0 text-brand-primary" />
+                {/* <Sparkles className="mt-0.5 h-5 w-5 shrink-0 text-brand-primary" /> */}
                 <p className="text-sm leading-relaxed text-white/90 sm:text-base">
                   {eventsSpotlight.uniqueAdvantage}
                 </p>

@@ -257,7 +257,8 @@ export default function ServicesPage() {
 
             <Reveal variant="curtain" duration={0.7} delay={0.08} className="lg:col-span-5">
               <EditorialImage
-                aspect="4/5"
+                src={facilitySupport.imageSlot.src}
+                aspect="3/2"
                 placeholderCategory={facilitySupport.imageSlot.category}
                 placeholderLabel={facilitySupport.imageSlot.label}
                 alt={facilitySupport.imageSlot.alt}

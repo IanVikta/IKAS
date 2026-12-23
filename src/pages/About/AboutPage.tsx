@@ -45,6 +45,7 @@ export default function AboutPage() {
 
             <Reveal variant="curtain" duration={0.7} delay={0.08} className="lg:col-span-5">
               <EditorialImage
+                src={introduction.imageSlot.src}
                 aspect="4/5"
                 placeholderCategory={introduction.imageSlot.category}
                 placeholderLabel={introduction.imageSlot.label}
